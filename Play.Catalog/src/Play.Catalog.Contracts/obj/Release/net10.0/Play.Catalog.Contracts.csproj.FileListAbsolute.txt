@@ -1,0 +1,11 @@
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/bin/Release/net10.0/Play.Catalog.Contracts.deps.json
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/bin/Release/net10.0/Play.Catalog.Contracts.dll
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/bin/Release/net10.0/Play.Catalog.Contracts.pdb
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/Play.Catalog.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/Play.Catalog.Contracts.AssemblyInfoInputs.cache
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/Play.Catalog.Contracts.AssemblyInfo.cs
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/Play.Catalog.Contracts.csproj.CoreCompileInputs.cache
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/Play.Catalog.Contracts.dll
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/refint/Play.Catalog.Contracts.dll
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/Play.Catalog.Contracts.pdb
+/Users/rahijamil/Code/asp.net/Play.Catalog/src/Play.Catalog.Contracts/obj/Release/net10.0/ref/Play.Catalog.Contracts.dll

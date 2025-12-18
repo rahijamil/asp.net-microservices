@@ -1,0 +1,12 @@
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/bin/Release/net10.0/Play.Common.deps.json
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/bin/Release/net10.0/Play.Common.dll
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/bin/Release/net10.0/Play.Common.pdb
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.csproj.AssemblyReference.cache
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.AssemblyInfoInputs.cache
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.AssemblyInfo.cs
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.csproj.CoreCompileInputs.cache
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.dll
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/refint/Play.Common.dll
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/Play.Common.pdb
+/Users/rahijamil/Code/asp.net/Play.Common/src/Play.Common/obj/Release/net10.0/ref/Play.Common.dll
